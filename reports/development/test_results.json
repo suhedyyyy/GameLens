@@ -1,0 +1,11 @@
+{
+  "tests_run": 163,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "successful": true,
+  "real_dataset_enabled": true,
+  "seconds": 145.42917980000493,
+  "python": "3.15.0",
+  "pandas": "3.1.2"
+}

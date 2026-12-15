@@ -1,0 +1,44 @@
+# Local environments, caches and temporary files
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.streamlit/secrets.toml
+*.part
+*.tmp
+*.zip
+
+# Keep the source metadata. Restore the large CSV with scripts/download_data.py.
+/data/raw/*
+!/data/raw/.gitkeep
+!/data/raw/steam_games_full.source.json
+
+# Include the prepared dashboard database and the selective Parquet example.
+/data/processed/*
+!/data/processed/.gitkeep
+!/data/processed/gamelens.sqlite3
+!/data/processed/gamelens.parquet
+
+# Include the cleaning audit and final test evidence.
+/reports/*
+!/reports/.gitkeep
+!/reports/data_quality.json
+!/reports/data_quality.md
+!/reports/development/
+/reports/development/*
+!/reports/development/test_results.json
+!/reports/development/test_results.log
+
+# Keep the two chart sets linked from the README.
+/outputs/*
+!/outputs/charts/
+/outputs/charts/*
+!/outputs/charts/rpg/
+/outputs/charts/rpg/*
+!/outputs/charts/**/genre_comparison.png
+!/outputs/charts/**/metascore_distribution.png
+!/outputs/charts/**/release_year_trends.png
+!/outputs/charts/**/top_rated_games.png
+!/outputs/charts/**/insights.json
+!/outputs/charts/**/insights.md
