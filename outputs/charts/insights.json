@@ -1,0 +1,844 @@
+{
+  "scope": {
+    "platform": "PC",
+    "source": "Cleaned Steam canonical catalog",
+    "genre": null,
+    "since_year": null,
+    "as_of_date": "2026-12-09"
+  },
+  "catalog": {
+    "games": 122498,
+    "scored_games": 4193,
+    "unscored_games": 118305,
+    "score_coverage_percent": 3.422913027151463
+  },
+  "top_games": {
+    "requested_n": 13,
+    "shown": 13,
+    "eligible": 4193,
+    "statements": [
+      "Showing 13 of 4,193 eligible scored games (requested Top 13).",
+      "The first displayed game is Disco Elysium - The Final Cut, with Metascore 97.",
+      "Displayed scores range from 94 to 97; ties use normalized title and AppID."
+    ],
+    "games": [
+      {
+        "appid": 632470,
+        "name": "Disco Elysium - The Final Cut",
+        "metascore": 97,
+        "primary_genre": "RPG",
+        "full_genres": [
+          "RPG"
+        ],
+        "release_year": 2019
+      },
+      {
+        "appid": 1086940,
+        "name": "Baldur's Gate 3",
+        "metascore": 96,
+        "primary_genre": "Adventure",
+        "full_genres": [
+          "Adventure",
+          "RPG",
+          "Strategy"
+        ],
+        "release_year": 2023
+      },
+      {
+        "appid": 7670,
+        "name": "BioShock™",
+        "metascore": 96,
+        "primary_genre": "Action",
+        "full_genres": [
+          "Action",
+          "RPG"
+        ],
+        "release_year": 2007
+      },
+      {
+        "appid": 271590,
+        "name": "Grand Theft Auto V Legacy",
+        "metascore": 96,
+        "primary_genre": "Action",
+        "full_genres": [
+          "Action",
+          "Adventure"
+        ],
+        "release_year": 2015
+      },
+      {
+        "appid": 70,
+        "name": "Half-Life",
+        "metascore": 96,
+        "primary_genre": "Action",
+        "full_genres": [
+          "Action"
+        ],
+        "release_year": 1998
+      },
+      {
+        "appid": 220,
+        "name": "Half-Life 2",
+        "metascore": 96,
+        "primary_genre": "Action",
+        "full_genres": [
+          "Action"
+        ],
+        "release_year": 2004
+      },
+      {
+        "appid": 1687950,
+        "name": "Persona 5 Royal",
+        "metascore": 95,
+        "primary_genre": "RPG",
+        "full_genres": [
+          "RPG"
+        ],
+        "release_year": 2022
+      },
+      {
+        "appid": 620,
+        "name": "Portal 2",
+        "metascore": 95,
+        "primary_genre": "Action",
+        "full_genres": [
+          "Action",
+          "Adventure"
+        ],
+        "release_year": 2011
+      },
+      {
+        "appid": 8870,
+        "name": "BioShock Infinite",
+        "metascore": 94,
+        "primary_genre": "Action",
+        "full_genres": [
+          "Action"
+        ],
+        "release_year": 2013
+      },
+      {
+        "appid": 2179850,
+        "name": "Cobalt Core",
+        "metascore": 94,
+        "primary_genre": "Indie",
+        "full_genres": [
+          "Indie",
+          "Strategy"
+        ],
+        "release_year": 2023
+      },
+      {
+        "appid": 373420,
+        "name": "Divinity: Original Sin - Enhanced Edition",
+        "metascore": 94,
+        "primary_genre": "Adventure",
+        "full_genres": [
+          "Adventure",
+          "Indie",
+          "RPG",
+          "Strategy"
+        ],
+        "release_year": 2015
+      },
+      {
+        "appid": 1245620,
+        "name": "ELDEN RING",
+        "metascore": 94,
+        "primary_genre": "Action",
+        "full_genres": [
+          "Action",
+          "RPG"
+        ],
+        "release_year": 2022
+      },
+      {
+        "appid": 1145350,
+        "name": "Hades II",
+        "metascore": 94,
+        "primary_genre": "Action",
+        "full_genres": [
+          "Action",
+          "Indie",
+          "RPG"
+        ],
+        "release_year": 2025
+      }
+    ]
+  },
+  "genre_comparison": {
+    "comparison_labels": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Massively Multiplayer",
+      "Racing",
+      "RPG",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "minimum_scored_sample": 30,
+    "leader": {
+      "genre": "RPG",
+      "mean": 74.84851694915254,
+      "median": 76.0,
+      "observations": 944
+    },
+    "groups": [
+      {
+        "genre_key": "rpg",
+        "genre": "RPG",
+        "catalog_games": 20965,
+        "scored_games": 944,
+        "mean": 74.848516949153,
+        "median": 76.0,
+        "in_comparison_set": true,
+        "eligible": true,
+        "exclusion_reason": null
+      },
+      {
+        "genre_key": "massively multiplayer",
+        "genre": "Massively Multiplayer",
+        "catalog_games": 2526,
+        "scored_games": 75,
+        "mean": 74.72,
+        "median": 76.0,
+        "in_comparison_set": true,
+        "eligible": true,
+        "exclusion_reason": null
+      },
+      {
+        "genre_key": "casual",
+        "genre": "Casual",
+        "catalog_games": 50196,
+        "scored_games": 582,
+        "mean": 73.994845360825,
+        "median": 75.0,
+        "in_comparison_set": true,
+        "eligible": true,
+        "exclusion_reason": null
+      },
+      {
+        "genre_key": "adventure",
+        "genre": "Adventure",
+        "catalog_games": 45106,
+        "scored_games": 1976,
+        "mean": 73.955465587045,
+        "median": 76.0,
+        "in_comparison_set": true,
+        "eligible": true,
+        "exclusion_reason": null
+      },
+      {
+        "genre_key": "strategy",
+        "genre": "Strategy",
+        "catalog_games": 22381,
+        "scored_games": 1035,
+        "mean": 73.889855072464,
+        "median": 75.0,
+        "in_comparison_set": true,
+        "eligible": true,
+        "exclusion_reason": null
+      },
+      {
+        "genre_key": "action",
+        "genre": "Action",
+        "catalog_games": 46154,
+        "scored_games": 2094,
+        "mean": 73.570678127985,
+        "median": 76.0,
+        "in_comparison_set": true,
+        "eligible": true,
+        "exclusion_reason": null
+      },
+      {
+        "genre_key": "indie",
+        "genre": "Indie",
+        "catalog_games": 80612,
+        "scored_games": 2363,
+        "mean": 73.323741007194,
+        "median": 75.0,
+        "in_comparison_set": true,
+        "eligible": true,
+        "exclusion_reason": null
+      },
+      {
+        "genre_key": "sports",
+        "genre": "Sports",
+        "catalog_games": 4871,
+        "scored_games": 113,
+        "mean": 73.238938053097,
+        "median": 75.0,
+        "in_comparison_set": true,
+        "eligible": true,
+        "exclusion_reason": null
+      },
+      {
+        "genre_key": "simulation",
+        "genre": "Simulation",
+        "catalog_games": 24093,
+        "scored_games": 645,
+        "mean": 72.66511627907,
+        "median": 74.0,
+        "in_comparison_set": true,
+        "eligible": true,
+        "exclusion_reason": null
+      },
+      {
+        "genre_key": "racing",
+        "genre": "Racing",
+        "catalog_games": 4077,
+        "scored_games": 123,
+        "mean": 71.154471544715,
+        "median": 73.0,
+        "in_comparison_set": true,
+        "eligible": true,
+        "exclusion_reason": null
+      },
+      {
+        "genre_key": "sexual content",
+        "genre": "Sexual Content",
+        "catalog_games": 88,
+        "scored_games": 2,
+        "mean": 74.0,
+        "median": 74.0,
+        "in_comparison_set": false,
+        "eligible": false,
+        "exclusion_reason": "not_in_game_genre_comparison_set"
+      },
+      {
+        "genre_key": "free to play",
+        "genre": "Free To Play",
+        "catalog_games": 12162,
+        "scored_games": 94,
+        "mean": 73.893617021277,
+        "median": 75.0,
+        "in_comparison_set": false,
+        "eligible": false,
+        "exclusion_reason": "not_in_game_genre_comparison_set"
+      },
+      {
+        "genre_key": "early access",
+        "genre": "Early Access",
+        "catalog_games": 11091,
+        "scored_games": 4,
+        "mean": 69.0,
+        "median": 64.0,
+        "in_comparison_set": false,
+        "eligible": false,
+        "exclusion_reason": "not_in_game_genre_comparison_set"
+      },
+      {
+        "genre_key": "nudity",
+        "genre": "Nudity",
+        "catalog_games": 94,
+        "scored_games": 3,
+        "mean": 67.333333333333,
+        "median": 73.0,
+        "in_comparison_set": false,
+        "eligible": false,
+        "exclusion_reason": "not_in_game_genre_comparison_set"
+      },
+      {
+        "genre_key": "violent",
+        "genre": "Violent",
+        "catalog_games": 413,
+        "scored_games": 6,
+        "mean": 65.666666666667,
+        "median": 66.0,
+        "in_comparison_set": false,
+        "eligible": false,
+        "exclusion_reason": "not_in_game_genre_comparison_set"
+      },
+      {
+        "genre_key": "gore",
+        "genre": "Gore",
+        "catalog_games": 256,
+        "scored_games": 1,
+        "mean": 58.0,
+        "median": 58.0,
+        "in_comparison_set": false,
+        "eligible": false,
+        "exclusion_reason": "not_in_game_genre_comparison_set"
+      },
+      {
+        "genre_key": "360 video",
+        "genre": "360 Video",
+        "catalog_games": 1,
+        "scored_games": 0,
+        "mean": null,
+        "median": null,
+        "in_comparison_set": false,
+        "eligible": false,
+        "exclusion_reason": "not_in_game_genre_comparison_set"
+      },
+      {
+        "genre_key": "accounting",
+        "genre": "Accounting",
+        "catalog_games": 30,
+        "scored_games": 0,
+        "mean": null,
+        "median": null,
+        "in_comparison_set": false,
+        "eligible": false,
+        "exclusion_reason": "not_in_game_genre_comparison_set"
+      },
+      {
+        "genre_key": "animation & modeling",
+        "genre": "Animation & Modeling",
+        "catalog_games": 477,
+        "scored_games": 0,
+        "mean": null,
+        "median": null,
+        "in_comparison_set": false,
+        "eligible": false,
+        "exclusion_reason": "not_in_game_genre_comparison_set"
+      },
+      {
+        "genre_key": "audio production",
+        "genre": "Audio Production",
+        "catalog_games": 225,
+        "scored_games": 0,
+        "mean": null,
+        "median": null,
+        "in_comparison_set": false,
+        "eligible": false,
+        "exclusion_reason": "not_in_game_genre_comparison_set"
+      },
+      {
+        "genre_key": "design & illustration",
+        "genre": "Design & Illustration",
+        "catalog_games": 580,
+        "scored_games": 0,
+        "mean": null,
+        "median": null,
+        "in_comparison_set": false,
+        "eligible": false,
+        "exclusion_reason": "not_in_game_genre_comparison_set"
+      },
+      {
+        "genre_key": "documentary",
+        "genre": "Documentary",
+        "catalog_games": 1,
+        "scored_games": 0,
+        "mean": null,
+        "median": null,
+        "in_comparison_set": false,
+        "eligible": false,
+        "exclusion_reason": "not_in_game_genre_comparison_set"
+      },
+      {
+        "genre_key": "education",
+        "genre": "Education",
+        "catalog_games": 461,
+        "scored_games": 0,
+        "mean": null,
+        "median": null,
+        "in_comparison_set": false,
+        "eligible": false,
+        "exclusion_reason": "not_in_game_genre_comparison_set"
+      },
+      {
+        "genre_key": "episodic",
+        "genre": "Episodic",
+        "catalog_games": 1,
+        "scored_games": 0,
+        "mean": null,
+        "median": null,
+        "in_comparison_set": false,
+        "eligible": false,
+        "exclusion_reason": "not_in_game_genre_comparison_set"
+      },
+      {
+        "genre_key": "game development",
+        "genre": "Game Development",
+        "catalog_games": 320,
+        "scored_games": 0,
+        "mean": null,
+        "median": null,
+        "in_comparison_set": false,
+        "eligible": false,
+        "exclusion_reason": "not_in_game_genre_comparison_set"
+      },
+      {
+        "genre_key": "movie",
+        "genre": "Movie",
+        "catalog_games": 2,
+        "scored_games": 0,
+        "mean": null,
+        "median": null,
+        "in_comparison_set": false,
+        "eligible": false,
+        "exclusion_reason": "not_in_game_genre_comparison_set"
+      },
+      {
+        "genre_key": "photo editing",
+        "genre": "Photo Editing",
+        "catalog_games": 180,
+        "scored_games": 0,
+        "mean": null,
+        "median": null,
+        "in_comparison_set": false,
+        "eligible": false,
+        "exclusion_reason": "not_in_game_genre_comparison_set"
+      },
+      {
+        "genre_key": "short",
+        "genre": "Short",
+        "catalog_games": 1,
+        "scored_games": 0,
+        "mean": null,
+        "median": null,
+        "in_comparison_set": false,
+        "eligible": false,
+        "exclusion_reason": "not_in_game_genre_comparison_set"
+      },
+      {
+        "genre_key": "software training",
+        "genre": "Software Training",
+        "catalog_games": 219,
+        "scored_games": 0,
+        "mean": null,
+        "median": null,
+        "in_comparison_set": false,
+        "eligible": false,
+        "exclusion_reason": "not_in_game_genre_comparison_set"
+      },
+      {
+        "genre_key": "tutorial",
+        "genre": "Tutorial",
+        "catalog_games": 1,
+        "scored_games": 0,
+        "mean": null,
+        "median": null,
+        "in_comparison_set": false,
+        "eligible": false,
+        "exclusion_reason": "not_in_game_genre_comparison_set"
+      },
+      {
+        "genre_key": "utilities",
+        "genre": "Utilities",
+        "catalog_games": 1077,
+        "scored_games": 0,
+        "mean": null,
+        "median": null,
+        "in_comparison_set": false,
+        "eligible": false,
+        "exclusion_reason": "not_in_game_genre_comparison_set"
+      },
+      {
+        "genre_key": "video production",
+        "genre": "Video Production",
+        "catalog_games": 338,
+        "scored_games": 0,
+        "mean": null,
+        "median": null,
+        "in_comparison_set": false,
+        "eligible": false,
+        "exclusion_reason": "not_in_game_genre_comparison_set"
+      },
+      {
+        "genre_key": "web publishing",
+        "genre": "Web Publishing",
+        "catalog_games": 112,
+        "scored_games": 0,
+        "mean": null,
+        "median": null,
+        "in_comparison_set": false,
+        "eligible": false,
+        "exclusion_reason": "not_in_game_genre_comparison_set"
+      }
+    ],
+    "statements": [
+      "Comparison uses a fixed set of game-related labels and at least 30 scored games per group.",
+      "A multi-genre game contributes once to every assigned genre; groups overlap and are not independent samples.",
+      "Among 10 eligible groups, RPG has the highest mean (74.85), based on 944 scored games; its median is 76.00."
+    ]
+  },
+  "release_years": {
+    "quality": {
+      "missing_release_year": 0,
+      "future_release_year_excluded": 0,
+      "year_chart_games": 122498,
+      "current_year_records": 84,
+      "missing_primary_genre": 8412,
+      "score_coverage_percent": 3.422913027151463
+    },
+    "peak_historical_year": {
+      "years": [
+        2025
+      ],
+      "games": 24970
+    },
+    "source_retrieved_date": "2026-12-09",
+    "counts": [
+      {
+        "release_year": 1997,
+        "game_count": 2,
+        "separate_observation": false
+      },
+      {
+        "release_year": 1998,
+        "game_count": 1,
+        "separate_observation": false
+      },
+      {
+        "release_year": 1999,
+        "game_count": 2,
+        "separate_observation": false
+      },
+      {
+        "release_year": 2000,
+        "game_count": 2,
+        "separate_observation": false
+      },
+      {
+        "release_year": 2001,
+        "game_count": 4,
+        "separate_observation": false
+      },
+      {
+        "release_year": 2002,
+        "game_count": 1,
+        "separate_observation": false
+      },
+      {
+        "release_year": 2003,
+        "game_count": 3,
+        "separate_observation": false
+      },
+      {
+        "release_year": 2004,
+        "game_count": 5,
+        "separate_observation": false
+      },
+      {
+        "release_year": 2005,
+        "game_count": 7,
+        "separate_observation": false
+      },
+      {
+        "release_year": 2006,
+        "game_count": 63,
+        "separate_observation": false
+      },
+      {
+        "release_year": 2007,
+        "game_count": 85,
+        "separate_observation": false
+      },
+      {
+        "release_year": 2008,
+        "game_count": 153,
+        "separate_observation": false
+      },
+      {
+        "release_year": 2009,
+        "game_count": 308,
+        "separate_observation": false
+      },
+      {
+        "release_year": 2010,
+        "game_count": 242,
+        "separate_observation": false
+      },
+      {
+        "release_year": 2011,
+        "game_count": 252,
+        "separate_observation": false
+      },
+      {
+        "release_year": 2012,
+        "game_count": 319,
+        "separate_observation": false
+      },
+      {
+        "release_year": 2013,
+        "game_count": 464,
+        "separate_observation": false
+      },
+      {
+        "release_year": 2014,
+        "game_count": 1516,
+        "separate_observation": false
+      },
+      {
+        "release_year": 2015,
+        "game_count": 2501,
+        "separate_observation": false
+      },
+      {
+        "release_year": 2016,
+        "game_count": 4140,
+        "separate_observation": false
+      },
+      {
+        "release_year": 2017,
+        "game_count": 5918,
+        "separate_observation": false
+      },
+      {
+        "release_year": 2018,
+        "game_count": 7442,
+        "separate_observation": false
+      },
+      {
+        "release_year": 2019,
+        "game_count": 7242,
+        "separate_observation": false
+      },
+      {
+        "release_year": 2020,
+        "game_count": 8803,
+        "separate_observation": false
+      },
+      {
+        "release_year": 2021,
+        "game_count": 11067,
+        "separate_observation": false
+      },
+      {
+        "release_year": 2022,
+        "game_count": 12282,
+        "separate_observation": false
+      },
+      {
+        "release_year": 2023,
+        "game_count": 14592,
+        "separate_observation": false
+      },
+      {
+        "release_year": 2024,
+        "game_count": 20028,
+        "separate_observation": false
+      },
+      {
+        "release_year": 2025,
+        "game_count": 24970,
+        "separate_observation": false
+      },
+      {
+        "release_year": 2026,
+        "game_count": 84,
+        "separate_observation": true
+      }
+    ],
+    "statements": [
+      "Release-year counts include 122,498 games, whether or not they have a critic score.",
+      "Unknown release years excluded: 0; years after the reference year excluded: 0.",
+      "The largest recorded count on the historical line is 24,970, in 2025.",
+      "Separate observations with unverified coverage (2026: 84). These counts cannot establish a market decline.",
+      "The input file was retrieved on 2026-12-09. The upstream coverage date is unverified.",
+      "The counts describe records in the Steam snapshot. Source coverage may vary across all release years."
+    ]
+  },
+  "distribution": {
+    "statistics": {
+      "observations": 4193,
+      "mean": 73.81302170283806,
+      "median": 75.0,
+      "sample_std": 10.287951165000324,
+      "minimum": 6.0,
+      "maximum": 97.0,
+      "q25": 68.0,
+      "q75": 81.0
+    },
+    "modal_bin": {
+      "ranges": [
+        {
+          "lower": 71,
+          "upper": 80
+        }
+      ],
+      "games_per_range": 1739,
+      "percent_per_range": 41.47388504650608
+    },
+    "bins": [
+      {
+        "lower": 1,
+        "upper": 10,
+        "count": 1
+      },
+      {
+        "lower": 11,
+        "upper": 20,
+        "count": 1
+      },
+      {
+        "lower": 21,
+        "upper": 30,
+        "count": 6
+      },
+      {
+        "lower": 31,
+        "upper": 40,
+        "count": 26
+      },
+      {
+        "lower": 41,
+        "upper": 50,
+        "count": 90
+      },
+      {
+        "lower": 51,
+        "upper": 60,
+        "count": 303
+      },
+      {
+        "lower": 61,
+        "upper": 70,
+        "count": 902
+      },
+      {
+        "lower": 71,
+        "upper": 80,
+        "count": 1739
+      },
+      {
+        "lower": 81,
+        "upper": 90,
+        "count": 1049
+      },
+      {
+        "lower": 91,
+        "upper": 100,
+        "count": 76
+      }
+    ],
+    "statements": [
+      "Valid critic Metascores cover 4,193 of 122,498 selected catalog games (3.42%).",
+      "The most populated 10-point range(s): 71-80, with 1,739 games each (41.47% of scored games each).",
+      "Mean is 73.81; median is 75.00. Median exceeds mean by 1.19 points.",
+      "Missing scores and zero sentinels are excluded; the scored subset is not a representative sample of the complete catalog."
+    ]
+  },
+  "limitations": [
+    "Descriptive comparisons do not establish causation or statistical significance.",
+    "Small groups below the disclosed threshold remain in the data report but are not compared in the genre chart.",
+    "Source coverage and critic coverage are incomplete. Canonical aliases are excluded consistently."
+  ],
+  "provenance": {
+    "data_audit_run_id": "8afe5b8e4d71026abeec1c7fbfa04b7981855e97708431e262631352da440ea5:1.2",
+    "source": {
+      "file_name": "steam_games_full.csv",
+      "size_bytes": 389154219,
+      "sha256": "8afe5b8e4d71026abeec1c7fbfa04b7981855e97708431e262631352da440ea5",
+      "dataset_page": "https://huggingface.co/datasets/zjgeritz/steam-games-dataset",
+      "provenance": {
+        "dataset": "zjgeritz/steam-games-dataset",
+        "source_page": "https://huggingface.co/datasets/zjgeritz/steam-games-dataset",
+        "revision": "d1abdb05996c4e152b58eca127ff01b3c00d68e5",
+        "url": "https://huggingface.co/datasets/zjgeritz/steam-games-dataset/resolve/d1abdb05996c4e152b58eca127ff01b3c00d68e5/games.csv?download=true",
+        "expected_bytes": 389154219,
+        "sha256": "8afe5b8e4d71026abeec1c7fbfa04b7981855e97708431e262631352da440ea5",
+        "license_as_declared": "CC-BY-4.0",
+        "retrieved_at_utc": "2026-12-09T11:28:10.964635+00:00",
+        "downloaded_bytes": 389154219
+      }
+    },
+    "matplotlib": "3.11.2",
+    "png_dpi": 180
+  }
+}
