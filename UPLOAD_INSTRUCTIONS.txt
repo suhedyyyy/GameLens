@@ -1,0 +1,18 @@
+GameLens data files for GitHub web upload
+
+Extract this ZIP into the root of your existing GameLens repository, preserving folders.
+
+Included:
+- data/processed/gamelens.parquet
+- data/raw/steam_games_full.source.json
+
+Do NOT upload the 371 MB raw CSV or the 49 MB SQLite database through GitHub's web upload page.
+
+To recreate the SQLite database locally:
+1. Open a terminal in the GameLens project root.
+2. Install requirements: python -m pip install -r requirements.txt
+3. Download the pinned source dataset: python scripts/download_data.py
+4. Prepare the database and quality reports: python scripts/prepare_data.py
+5. Start the dashboard: python main.py dashboard
+
+The project README also documents the workflow. The SQLite database is required by the dashboard, so it must be generated locally before running the dashboard. The source CSV is intentionally not committed to Git.

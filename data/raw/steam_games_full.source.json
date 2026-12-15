@@ -1,0 +1,11 @@
+{
+  "dataset": "zjgeritz/steam-games-dataset",
+  "source_page": "https://huggingface.co/datasets/zjgeritz/steam-games-dataset",
+  "revision": "d1abdb05996c4e152b58eca127ff01b3c00d68e5",
+  "url": "https://huggingface.co/datasets/zjgeritz/steam-games-dataset/resolve/d1abdb05996c4e152b58eca127ff01b3c00d68e5/games.csv?download=true",
+  "expected_bytes": 389154219,
+  "sha256": "8afe5b8e4d71026abeec1c7fbfa04b7981855e97708431e262631352da440ea5",
+  "license_as_declared": "CC-BY-4.0",
+  "retrieved_at_utc": "2026-12-09T11:28:10.964635+00:00",
+  "downloaded_bytes": 389154219
+}
