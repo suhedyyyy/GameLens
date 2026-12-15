@@ -1,0 +1,209 @@
+/* GameLens colors follow the local Streamlit theme. */
+.stApp {
+  --gl-panel: #0f1827;
+  --gl-panel-raised: #141f30;
+  --gl-border: #334157;
+  --gl-muted: #adbacd;
+  --gl-ink: #edf2fa;
+  --gl-mint: #54e6c1;
+  --gl-radius: 9px;
+}
+.stMainBlockContainer {
+  max-width: 1430px;
+  padding: 2.1rem 2.4rem 3rem;
+}
+.stMainBlockContainer [data-testid="stVerticalBlock"] { gap: .85rem; }
+.stMainBlockContainer h1 {
+  padding: 0 0 .16rem;
+  font-size: clamp(1.9rem, 3vw, 2.55rem);
+  line-height: 1.15;
+  letter-spacing: -.035em;
+}
+.stMainBlockContainer h2, .stMainBlockContainer h3 {
+  padding: 0;
+  font-size: 1.13rem;
+  line-height: 1.3;
+  letter-spacing: -.012em;
+}
+[data-testid="stSidebarUserContent"] { padding-top: .8rem; }
+[data-testid="stSidebar"] h2 { font-size: 1.15rem; }
+[data-testid="stSidebar"] h3 { font-size: .9rem; }
+.st-key-page [role="radiogroup"] { gap: .18rem; }
+.st-key-page label { padding: .16rem 0; }
+.st-key-page label:has(input:checked) p { font-weight: 700; }
+.st-key-catalog_filters { padding-top: .25rem; }
+.st-key-catalog_filters [data-testid="stCaptionContainer"] { color: var(--gl-muted); }
+[data-testid="stCaptionContainer"] p { color: var(--gl-muted); }
+[data-testid="stMetric"] {
+  border-color: var(--gl-border);
+  border-radius: var(--gl-radius);
+  background: var(--gl-panel);
+  padding: .42rem .55rem;
+}
+[data-testid="stMetricLabel"] p { font-size: .84rem; }
+[data-testid="stMetricValue"] {
+  font-size: clamp(1.45rem, 2.1vw, 1.9rem);
+  font-weight: 675;
+  font-variant-numeric: tabular-nums;
+}
+.st-key-distribution_card, .st-key-release_card, .st-key-genre_card, .st-key-insights_card,
+.st-key-ranking_chart_card {
+  border-color: var(--gl-border);
+  background: var(--gl-panel);
+  border-radius: var(--gl-radius);
+}
+.gl-insight {
+  display: flex;
+  align-items: baseline;
+  gap: .65rem;
+  background: var(--gl-panel-raised);
+  border-radius: 6px;
+  padding: .62rem .72rem;
+  color: var(--gl-muted);
+  font-size: .81rem;
+  line-height: 1.45;
+}
+.gl-insight strong { color: var(--gl-mint); }
+.gl-key-insights { padding-left: 1.05rem; margin: 0; }
+.gl-key-insights li { margin: 0 0 .7rem; font-size: .88rem; line-height: 1.5; }
+.gl-key-insights li:last-child { margin-bottom: 0; }
+.gl-key-insights li::marker { color: var(--gl-mint); }
+.gl-art {
+  display: block;
+  width: 100%;
+  aspect-ratio: 460 / 215;
+  background-color: #19263a;
+  background-image: var(--game-cover, none), var(--gl-placeholder);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border: 1px solid #34445c;
+  border-radius: 7px;
+}
+.st-key-ranking_view_controls button[aria-pressed="true"] { background: #15362f; color: #a1f4df; }
+.gl-match-count { color: var(--gl-muted); font-size: .88rem; }
+.gl-match-count strong { color: var(--gl-mint); }
+.gl-search-list { display: grid; gap: .72rem; }
+.gl-game-card {
+  display: grid;
+  grid-template-columns: clamp(8rem, 23%, 15rem) minmax(0, 1fr) auto;
+  gap: .9rem;
+  align-items: start;
+  padding: .85rem;
+  background: var(--gl-panel);
+  border: 1px solid var(--gl-border);
+  border-radius: var(--gl-radius);
+}
+.gl-game-body h2 { overflow-wrap: anywhere; margin: 0 0 .48rem; font-size: 1.27rem; }
+.gl-game-meta, .gl-game-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem .7rem;
+  align-items: center;
+  color: var(--gl-muted);
+  font-size: .84rem;
+}
+.gl-game-meta b { color: var(--gl-ink); font-weight: 600; }
+.gl-game-tags { margin-top: .52rem; }
+.gl-tag { background: #26364d; color: var(--gl-ink); padding: .15rem .52rem; border-radius: 5px; }
+.gl-details { margin-top: .47rem; color: var(--gl-muted); font-size: .77rem; }
+.gl-details summary { cursor: pointer; width: fit-content; }
+.gl-details p { margin: .5rem 0 0; }
+.gl-score {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 5.2rem;
+  padding: .48rem .52rem;
+  border-radius: 8px;
+  border: 1px solid var(--score-edge);
+  background: var(--score-bg);
+  color: var(--score-text);
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+}
+.gl-score strong { font-size: 1.6rem; }
+.gl-score-label { font-size: .59rem; letter-spacing: .065em; text-transform: uppercase; margin-top: .15rem; }
+.gl-score-high { --score-edge: #427e65; --score-bg: #173c32; --score-text: #ccf5df; }
+.gl-score-medium { --score-edge: #837144; --score-bg: #3b3321; --score-text: #f6e4ab; }
+.gl-score-low { --score-edge: #985962; --score-bg: #462b36; --score-text: #f6c7ce; }
+.gl-score-missing { --score-edge: #56647a; --score-bg: #283448; --score-text: #d3dceb; }
+.gl-score-compact { min-width: 2.55rem; padding: .25rem .47rem; border-radius: 5px; }
+.gl-score-compact strong { font-size: 1rem; }
+.gl-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--gl-border);
+  border-radius: var(--gl-radius);
+  background: var(--gl-panel);
+}
+.gl-table { border-collapse: collapse; width: 100%; font-size: .86rem; color: var(--gl-ink); }
+.gl-table th, .gl-table td { padding: .55rem .7rem; border-bottom: 1px solid #29364b; text-align: left; }
+.gl-table thead th { background: var(--gl-panel-raised); color: #dbe3f2; font-weight: 650; }
+.gl-table tbody th { font-weight: 600; }
+.gl-table tbody tr:last-child > * { border-bottom: 0; }
+.gl-table tbody tr:hover { background: var(--gl-panel-raised); }
+.gl-ranking-table { min-width: 34rem; }
+.gl-ranking-table thead th:nth-child(2) { width: 53%; }
+.gl-ranking-table th:nth-child(3), .gl-ranking-table th:nth-child(4), .gl-ranking-table th:nth-child(5) { white-space: nowrap; }
+.gl-ranking-table td:first-child, .gl-ranking-table th:first-child { text-align: center; }
+.gl-ranking-table td:last-child, .gl-ranking-table th:last-child { text-align: center; }
+.gl-ranked-game { display: flex; align-items: center; gap: .7rem; text-align: left; }
+.gl-ranked-game .gl-art { width: 5.3rem; flex: 0 0 5.3rem; border-radius: 5px; }
+.gl-rank { color: var(--gl-muted); }
+.gl-pipeline { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.45rem; }
+.gl-stage {
+  position: relative;
+  display: grid;
+  align-items: center;
+  justify-items: center;
+  gap: .28rem;
+  text-align: center;
+  padding: .85rem .5rem;
+  min-height: 7.2rem;
+  background: #19283b;
+  border: 1px solid #435975;
+  border-radius: var(--gl-radius);
+}
+.gl-stage:nth-child(n+3) { background: #163138; border-color: #456d77; }
+.gl-stage:last-child { background: #193838; border-color: #578c7e; }
+.gl-stage:not(:last-child)::after {
+  content: "→";
+  position: absolute;
+  top: 42%;
+  left: calc(100% + .23rem);
+  color: #bbc9dc;
+}
+.gl-stage-label { font-size: .88rem; font-weight: 650; }
+.gl-stage strong { font-size: 1.35rem; font-variant-numeric: tabular-nums; color: #f2f7ff; }
+.gl-stage small { color: var(--gl-muted); line-height: 1.35; }
+.gl-audit-table tbody td:first-child, .gl-audit-table thead th:first-child { text-align: center; }
+.gl-audit-table tbody td { color: #c0cce0; line-height: 1.45; }
+.gl-audit-table th:nth-child(2) { min-width: 8.5rem; }
+@media (max-width: 1050px) {
+  .st-key-overview_genres [data-testid="stHorizontalBlock"] { flex-wrap: wrap; }
+  .st-key-overview_genres [data-testid="stColumn"] { min-width: 100%; }
+}
+@media (max-width: 760px) {
+  .stMainBlockContainer { padding: 4.35rem 1rem 2.5rem; }
+  .st-key-headline_metrics [data-testid="stHorizontalBlock"] {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .55rem;
+  }
+  .st-key-headline_metrics [data-testid="stColumn"] { width: 100%; min-width: 0; }
+  .st-key-overview_charts [data-testid="stHorizontalBlock"] { flex-wrap: wrap; }
+  .st-key-overview_charts [data-testid="stColumn"] { min-width: 100%; }
+  .gl-pipeline { grid-template-columns: 1fr; gap: .65rem; }
+  .gl-stage { min-height: 0; }
+  .gl-stage:not(:last-child)::after { content: none; }
+  .gl-game-card { grid-template-columns: minmax(0, 1fr) auto; gap: .72rem; }
+  .gl-game-card .gl-art { grid-column: 1 / -1; max-width: 17rem; }
+  .gl-score { min-width: 4.25rem; }
+  .gl-score-compact { min-width: 2.55rem; }
+}
+@media (max-width: 380px) {
+  .stMainBlockContainer { padding-inline: .7rem; }
+  .gl-game-card { padding: .62rem; }
+  .gl-game-body h2 { font-size: 1.02rem; }
+}
